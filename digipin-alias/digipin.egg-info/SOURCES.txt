@@ -1,0 +1,8 @@
+LICENSE
+README.md
+pyproject.toml
+digipin.egg-info/PKG-INFO
+digipin.egg-info/SOURCES.txt
+digipin.egg-info/dependency_links.txt
+digipin.egg-info/requires.txt
+digipin.egg-info/top_level.txt
